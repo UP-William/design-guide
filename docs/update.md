@@ -32,7 +32,7 @@ git push origin main
 - 分支：<code>main</code>
 - GitHub Pages：仓库根目录的 <code>index.html</code>；有 <code>.nojekyll</code>，无需构建服务器。
 - 发布后打开 <https://up-william.github.io/design-guide/>，等 Pages 部署完成，在桌面和窄屏各检查四个入口。
-- 旧仓库 <code>UP-William/ai-design-fieldbook</code> 已归档；其 Pages 首页只保留跳转。两站在同一个 <code>up-william.github.io</code> origin，原有 <code>paths26.*</code> 本地数据可直接沿用。
+- 2026-12-29 起，原 fieldbook 的资料与提交历史已并入本仓库；唯一正式地址是 <https://up-william.github.io/design-guide/>。浏览器里的 <code>paths26.*</code> 本地数据继续沿用。
 
 ## 校验与备份
 

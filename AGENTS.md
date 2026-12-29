@@ -13,7 +13,7 @@
 - <code>index.html</code> 是构建产物，不要手改；改 <code>data/guide.json</code>、<code>data/growth.json</code> 或 <code>src/guide.template.html</code> 后重建。
 - 四组数据的条数固定为 <code>ai: 59</code>、<code>study: 65</code>、<code>jobs: 200</code>、<code>growth: 48</code>；增删条目要同步改 <code>scripts/validate.py</code> 的期望值。
 - 每条记录必须保留 <code>id</code> 与来源链接（ai/study 为 <code>urls</code>，jobs/growth 为带标签的 <code>links</code>）。编号删除后留空，不重排，不改旧 ID。
-- 浏览器记忆约定：存储前缀是 <code>paths26.</code>，读取 <code>paths26.favs</code>、<code>paths26.done</code>、<code>paths26.growth1</code>。不要改名、清空或迁移这些键。旧页面同属一个 origin，数据通过同源共享。
+- 浏览器记忆约定：存储前缀是 <code>paths26.</code>，读取 <code>paths26.favs</code>、<code>paths26.done</code>、<code>paths26.growth1</code>。不要改名、清空或迁移这些键；它们属于 <code>up-william.github.io</code> 这个 origin。
 - 页面保持单文件自包含：不引外部 script、样式、字体、统计脚本。canonical link 和 data URI 图标除外。
 - 隐私边界：不把姓名、学号、联系方式、账号密码、精确住址或客户资料写进任何文件。本仓库当前是公开资料库；不要自行更改可见性。
 

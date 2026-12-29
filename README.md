@@ -11,11 +11,9 @@
 | [设计求职](https://up-william.github.io/design-guide/#jobs) | 200 | 检索设计岗位与团队 |
 | [获客变现](https://up-william.github.io/design-guide/#growth) | 48 | 查阅公开案例、试算半年目标并按渠道复盘 |
 
-## 合并说明
+## 历史与本地数据
 
-2026-12-29：原 <code>UP-William/ai-design-fieldbook</code> 的历史与资料已合并进 <code>UP-William/design-guide</code>。原 fieldbook 的提交历史、59 / 65 / 200 条数据、许可与说明均保留在这里；旧仓库会引导到当前地址。原指南的 48 条获客变现数据继续作为正典。
-
-两份页面同属 <code>up-william.github.io</code> 这一同源站点，所以浏览器里的收藏、任务勾选和手填月报无需迁移。页面继续读写原来的 <code>paths26.favs</code>、<code>paths26.done</code> 和 <code>paths26.growth1</code> 键，不重排记录 ID，也不清空本地数据。
+2026-12-29 起，原 fieldbook 的资料、数据与提交历史已并入本仓库；这里是唯一维护的《设计行动指南》。浏览器中的收藏、任务勾选和手填月报继续使用 <code>paths26.favs</code>、<code>paths26.done</code> 和 <code>paths26.growth1</code>，无需迁移。
 
 ## 获客变现
 
@@ -65,4 +63,4 @@ python scripts/validate.py
 
 ## 许可是什么
 
-见 <code>LICENSE</code>：原 fieldbook 的版权说明一并保留。第三方活动、院校、企业名称与链接归各自权利人所有；公开可读不等于转载授权。
+见 <code>LICENSE</code>：原资料的版权说明一并保留。第三方活动、院校、企业名称与链接归各自权利人所有；公开可读不等于转载授权。
